@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-dp1K/Iloyvc6pNZ0j+A67ePn0o4rWFvaxfjkDJ/aCaE='; form-action https://sigma5.app.n8n.cloud; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-Cc/b3nWgDDljfZ70wwxw2nkM7q24H1e7L7qqbYIM/x8='; form-action https://sigma5.app.n8n.cloud; base-uri 'none'">
 <title>Anmeldung – Journalist Assistant</title>
 <style>
 :root{--bg:#f2f5f6;--card:#fff;--ink:#14232b;--mut:#5b6b73;--line:#d5dde0;--acc:#0f5f66;--bad:#a02828;--badb:#fbe4e4;--mid:#8a5a00;--midb:#fbf0d9}
@@ -37,6 +37,7 @@ input:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offs
 <div class="err" id="m1" hidden>Anmeldung nicht möglich. Bitte Zugang und Passwort prüfen.</div>
 <div class="err" id="m2" hidden>Zu viele Fehlversuche. Bitte in 15 Minuten erneut versuchen.</div>
 <div class="note" id="m3" hidden>Bitte melden Sie sich an.</div>
+<div class="note" id="m4" hidden>Ihr Zugang ist abgelaufen. Bitte wenden Sie sich an Ihre Ansprechperson.</div>
 <div class="card">
 <form method="post" action="https://sigma5.app.n8n.cloud/webhook/partner-portal">
 <input type="hidden" name="a" value="login">
@@ -49,6 +50,6 @@ input:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offs
 </div>
 <div class="foot">Journalist Assistant – Testversion (Prototyp), keine Gewähr. Bitte keine personenbezogenen Daten eingeben.</div>
 </main>
-<script>(function(){var q=new URLSearchParams(location.search);var k=(q.get('k')||'').toLowerCase();var f=document.getElementById('k');if(/^[a-z0-9-]{3,40}$/.test(k)){f.value=k;document.getElementById('pw').focus();}else{f.focus();}var m={'1':'m1','2':'m2','3':'m3'}[q.get('e')||''];if(m){document.getElementById(m).hidden=false;}document.addEventListener('submit',function(e){var b=e.target.querySelector('button[type=submit]');if(!b||b.disabled)return;b.setAttribute('data-label',b.textContent);b.textContent=b.getAttribute('data-busy')||b.textContent;b.classList.add('busy');setTimeout(function(){b.disabled=true;},0);});window.addEventListener('pageshow',function(e){if(!e.persisted)return;var l=document.querySelectorAll('button.busy');for(var i=0;i<l.length;i++){l[i].disabled=false;l[i].classList.remove('busy');l[i].textContent=l[i].getAttribute('data-label')||l[i].textContent;}});})();</script>
+<script>(function(){var q=new URLSearchParams(location.search);var k=(q.get('k')||'').toLowerCase();var f=document.getElementById('k');if(/^[a-z0-9-]{3,40}$/.test(k)){f.value=k;document.getElementById('pw').focus();}else{f.focus();}var m={'1':'m1','2':'m2','3':'m3','4':'m4'}[q.get('e')||''];if(m){document.getElementById(m).hidden=false;}document.addEventListener('submit',function(e){var b=e.target.querySelector('button[type=submit]');if(!b||b.disabled)return;b.setAttribute('data-label',b.textContent);b.textContent=b.getAttribute('data-busy')||b.textContent;b.classList.add('busy');setTimeout(function(){b.disabled=true;},0);});window.addEventListener('pageshow',function(e){if(!e.persisted)return;var l=document.querySelectorAll('button.busy');for(var i=0;i<l.length;i++){l[i].disabled=false;l[i].classList.remove('busy');l[i].textContent=l[i].getAttribute('data-label')||l[i].textContent;}});})();</script>
 </body>
 </html>
